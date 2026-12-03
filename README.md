@@ -128,10 +128,10 @@ urlpatterns = [
 
 
 ## OUTPUT:
-<img width="1902" height="966" alt="Screenshot 2026-12-03 221815" src="https://github.com/user-attachments/assets/88a9c75c-c52e-4553-8439-8e869df5e747" />
+![Uploading Screenshot 2026-12-03 221714.png…]()
 <img width="1911" height="966" alt="Screenshot 2026-12-03 221800" src="https://github.com/user-attachments/assets/ed3ce011-dca0-4932-ae50-0d4cf01e6a2f" />
 <img width="1916" height="967" alt="Screenshot 2026-12-03 221731" src="https://github.com/user-attachments/assets/fb1e5552-c1c7-4e43-afd4-b4a72284d112" />
-<img width="1908" height="966" alt="Screenshot 2026-12-03 221714" src="https://github.com/user-attachments/assets/195574e5-2e46-4526-8b31-dde3928300ed" />
+<img width="1902" height="966" alt="Screenshot 2026-12-03 221815" src="https://github.com/user-attachments/assets/88a9c75c-c52e-4553-8439-8e869df5e747" />
 
 
 
